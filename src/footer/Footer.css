@@ -1,0 +1,22 @@
+.footer {
+  background-color: #0b1020;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+}
+
+.contact-info h4 {
+  color: #f97316;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  color: #d1d5db;
+}

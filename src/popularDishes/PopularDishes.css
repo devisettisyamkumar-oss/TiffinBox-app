@@ -1,0 +1,75 @@
+.popular-dishes {
+  padding: 60px;
+  background-color: #0b1020;
+}
+
+.popular-dishes h2 {
+  color: #ffffff;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.dish-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.dish-card {
+  min-width: 250px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0;
+}
+
+.dish-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.dish-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.dish-card:hover img {
+  transform: scale(1.08);
+}
+
+.dish-card h3,
+.dish-card p {
+  padding: 10px 15px;
+}
+
+.dish-card h3 {
+  margin: 0;
+  color: #222;
+}
+
+.dish-card p {
+  margin: 0;
+  color: #555;
+  font-weight: bold;
+}
+
+.order-btn {
+  margin: 10px 15px 15px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff6b35;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.order-btn:hover {
+  background-color: #e85a2a;
+  transform: scale(1.05);
+}

@@ -1,0 +1,50 @@
+.book-table-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px;
+  background-color: #0b1020
+}
+
+.book-image-container {
+  flex: 1;
+}
+
+.book-image-container img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.book-content {
+  flex: 1;
+}
+
+.book-content h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.book-content p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.book-content button {
+  padding: 12px 24px;
+  border: none;
+  background-color: #f97316;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .book-table-section {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .book-content {
+    text-align: center;
+  }
+}
